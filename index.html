@@ -1096,6 +1096,17 @@ const beliefData = {
     explain:`Avocado, olive oil, nuts, granola, hummus, smoothies, protein bars, sourdough, peanut butter, and clean snacks can all body-slam a deficit while wearing wellness branding. Healthy food is great. But fat loss still cares about amounts. You do not need to track forever, but if you keep saying you eat healthy while nothing changes, it is time to check whether your healthy choices have quietly formed a calorie gang.` },
 };
 
+
+function applyNotTrainingCopy(notTraining) {
+  if (!window._fitGym) window._fitGym = Object.assign({}, leakProfiles.fitness);
+  if (notTraining) {
+    leakProfiles.fitness = { name:`🏋️ Not Training Yet`,
+      desc:`Food does the heavy lifting for fat loss, but you're missing your best support act. Strength training gets you active, builds and protects muscle so your metabolism has more to work with, and helps the scales actually shift. It also protects your muscle and bones for later life, and that matters more every year.`,
+      fix:`For 72 hours: do one 30-minute session. Bodyweight at home is fine. Squats, press-ups against the kitchen counter, a brisk walk to finish. Start small. Just start.` };
+  } else {
+    leakProfiles.fitness = Object.assign({}, window._fitGym);
+  }
+}
 const leakProfiles = {
   swiperight: { name:`💔 The Swipe Right`,    desc:`You dated every diet, committed to none. You swiped right on keto, Slimming World, fasting, shakes and clean eating, then ghosted them by Thursday. The problem was never the plan. It was the pattern.`, fix:`For 72 hours: stop looking for another diet. Don't download one, research one or start another Monday plan. We're about to build your starting point from your actual numbers.` },
   restart:    { name:`🔄 The Restart Cycle`,  desc:`You don't fail diets. You abandon them before they can work, then blame the diet. Every Monday is a new opening night for the same show with the same ending.`,                                          fix:`For 72 hours: no restart allowed. If yesterday was bad, today is the next meal. One comma, not a full stop. No new plan required.` },
@@ -1328,8 +1339,8 @@ function buildCrimeScene() {
   verdict.textContent = `Interesting. So it's not that you haven't tried. It's that every plan either made you obsessive, miserable, hungry, or weird around a potato.`;
   body.appendChild(verdict);
   const skipBtn = document.createElement('button');
-  skipBtn.className = 'cta-skip'; skipBtn.style.cssText = 'background:transparent;border:none;font-size:12px;color:var(--text-7);width:100%;padding:10px;cursor:pointer;font-family:Georgia,serif;display:block;text-align:center;';
-  skipBtn.textContent = `I haven't dieted before. Skip this`;
+  skipBtn.className = 'opt'; skipBtn.style.cssText = 'width:100%;text-align:center;font-weight:600;margin:0 0 12px;display:block;';
+  skipBtn.textContent = `This is my first time. Skip this`;
   skipBtn.onclick = () => { neverDieted = true; go(3); };
   const continueBtn = document.createElement('button');
   continueBtn.className = 'cta';
@@ -1340,7 +1351,7 @@ function buildCrimeScene() {
     else { neverDieted = true; go(3); }
   };
   body.appendChild(continueBtn);
-  body.appendChild(skipBtn);
+  body.insertBefore(skipBtn, body.firstChild);
 }
 
 // ── TRACKING BRANCH ───────────────────────────────────────────────────────
@@ -1425,7 +1436,8 @@ function recomputeScores() {
   Object.values(ldAnswers.food || {}).forEach(a => { if (a==='yes'||a==='attacked') foodScores[a]++; });
   // Training: each question has its own "problem" answer. Q0 (do you train?) is context, never a problem.
   const trainProblem = { 1:['yes','attacked'], 2:['no','attacked'], 3:['yes','attacked'], 4:['yes','attacked'] };
-  Object.entries(ldAnswers.training || {}).forEach(([i,a]) => { const p = trainProblem[i]; if (p && p.includes(a)) { if (a==='no') fitnessScores.yes++; else fitnessScores[a]++; } });
+  const doesNotTrain = (ldAnswers.training || {})[0] === 'no';
+  Object.entries(ldAnswers.training || {}).forEach(([i,a]) => { if (doesNotTrain && +i > 0) return; const p = trainProblem[i]; if (p && p.includes(a)) { if (a==='no') fitnessScores.yes++; else fitnessScores[a]++; } });
   Object.values(ynAnswers).forEach(a => { awarenessScores.total++; if (a==='no') awarenessScores.no++; });
 }
 
@@ -1560,6 +1572,9 @@ function scoreLeaks() {
   // Fitness
   scores.fitness += fitHits * 2;
   if (selectedBeliefs.includes('exercise')) scores.fitness += 2;
+  // Not training at all is a gap too, weighted below food
+  if ((ldAnswers.training || {})[0] === 'no') scores.fitness += 3;
+  applyNotTrainingCopy((ldAnswers.training || {})[0] === 'no');
 
   // Weekends
   if (selectedBeliefs.includes('weekends')) scores.weekends += 4;
@@ -1608,7 +1623,7 @@ function buildMiniResult() {
   primaryLeak = ranked[0];
 
   const leakLabels = {
-    food:'food logging', fitness:'training intensity',
+    food:'food logging', fitness:((ldAnswers.training || {})[0] === 'no' ? 'not training yet' : 'training intensity'),
     weekends:'weekend behaviour', beliefs:'misplaced blame',
     swiperight:'diet hopping', restart:'restart cycle',
     menopause:'hormonal shift', none:''
