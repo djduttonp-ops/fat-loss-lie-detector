@@ -16,14 +16,14 @@
 <meta name="twitter:description" content="Take the free audit to find out what's actually stalling your fat loss: food, tracking, training or hormones. No guessing, just answers.">
 <meta name="twitter:image" content="https://fatlosslie.netlify.app/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
   :root, [data-theme="dark"] {
     --bg: #141414; --bg-deep: #0a0a0a; --status: #000;
     --surface: #141414; --surface-2: #1a1a1a; --surface-gold: #1e1a10;
     --border: #2a2a2a; --border-2: #333; --border-faint: #1e1e1e;
     --text: #f0f0f0; --text-2: #ccc; --text-3: #999; --text-4: #888; --text-5: #777; --text-6: #666; --text-7: #555; --text-8: #444;
-    --gold: #C9A84C; --gold-fill: #C9A84C; --gold-hover: #d4b05a; --on-gold: #0a0a0a; --gold-dim33: rgba(201,168,76,0.33);
+    --gold: #d7ff46; --gold-fill: #d7ff46; --gold-hover: #d4b05a; --on-gold: #0a0a0a; --gold-dim33: rgba(215,255,70,0.33);
     --red-bg: #1a0f0f; --red-border: #8b2020; --red-text: #cc6666;
     --green-bg: #0f1a0f; --green-border: #1a4a1a; --green-text: #66aa66;
     --nav-bg: rgba(10,10,10,0.97);
@@ -34,17 +34,17 @@
     --surface: #ffffff; --surface-2: #f0ede6; --surface-gold: #f8f1dc;
     --border: #d9d4c9; --border-2: #c9c3b6; --border-faint: #e6e1d7;
     --text: #17150f; --text-2: #2b2924; --text-3: #4a473f; --text-4: #565349; --text-5: #5f5c52; --text-6: #6a675d; --text-7: #7a776d; --text-8: #8e8b81;
-    --gold: #8f6f1c; --gold-fill: #C9A84C; --gold-hover: #b8963c; --on-gold: #0a0a0a; --gold-dim33: rgba(143,111,28,0.35);
+    --gold: #8f6f1c; --gold-fill: #d7ff46; --gold-hover: #b8963c; --on-gold: #0a0a0a; --gold-dim33: rgba(143,111,28,0.35);
     --red-bg: #fbeceb; --red-border: #b8342a; --red-text: #a12b22;
     --green-bg: #eaf5ea; --green-border: #2f7a2f; --green-text: #2c6b2c;
     --nav-bg: rgba(255,255,255,0.97);
     color-scheme: light;
   }
   [data-theme="light"] .cta { color: #0a0a0a; }
-  [data-theme="light"] .pill { background: rgba(201,168,76,0.18); }
+  [data-theme="light"] .pill { background: rgba(215,255,70,0.18); }
   [data-theme="light"] .theme-toggle { color: var(--text-4); }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: var(--bg); font-family: Georgia, 'Times New Roman', serif; color: var(--text); display: flex; justify-content: center; min-height: 100vh; }
+  body { background: var(--bg); font-family: Inter, -apple-system, sans-serif; color: var(--text); display: flex; justify-content: center; min-height: 100vh; }
   #app { width: 100%; max-width: 420px; min-height: 100vh; display: flex; flex-direction: column; background: var(--bg); }
   .status-bar { height: 12px; background: var(--status); }
   .progress-wrap { padding: 12px 24px 0; }
@@ -56,7 +56,7 @@
   .body { padding: 16px 24px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
   .body-sm { padding: 14px 24px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
   .logo { font-size: 20px; font-weight: 700; color: var(--gold); letter-spacing: -0.02em; margin-bottom: 2px; }
-  .pill { display: inline-block; font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; background: rgba(201,168,76,0.13); color: var(--gold); border: 0.5px solid rgba(201,168,76,0.27); margin-bottom: 12px; }
+  .pill { display: inline-block; font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; background: rgba(215,255,70,0.13); color: var(--gold); border: 0.5px solid rgba(215,255,70,0.27); margin-bottom: 12px; }
   h1, h2 { font-size: 22px; font-weight: 700; color: var(--text); line-height: 1.3; margin-bottom: 8px; }
   .sub { font-size: 14px; color: var(--text-3); line-height: 1.65; }
   .sub-sm { font-size: 13px; color: var(--text-4); line-height: 1.6; }
@@ -66,42 +66,42 @@
   .quote { font-size: 14px; color: var(--gold); font-style: italic; line-height: 1.5; padding: 4px 0; }
   .divider { height: 0.5px; background: var(--border); margin: 4px 0; }
   .spacer { flex: 1; min-height: 12px; }
-  button { font-family: Georgia, serif; cursor: pointer; }
+  button { font-family: Inter, -apple-system, sans-serif; cursor: pointer; }
   .opt { background: var(--surface); border: 0.5px solid var(--border); border-radius: 10px; padding: 13px 16px; font-size: 14px; color: var(--text-2); text-align: left; width: 100%; line-height: 1.45; transition: all 0.15s; cursor: pointer; }
   .opt:hover { background: var(--surface-2); border-color: var(--text-8); }
-  .opt.selected { background: var(--surface-gold); border-color: rgba(201,168,76,0.33); color: var(--text); font-weight: 600; }
-  .opt:hover { border-color: rgba(201,168,76,0.33); }
-  .opt.selected { background: var(--surface-gold); border-color: rgba(201,168,76,0.33); color: var(--text); }
+  .opt.selected { background: var(--surface-gold); border-color: rgba(215,255,70,0.33); color: var(--text); font-weight: 600; }
+  .opt:hover { border-color: rgba(215,255,70,0.33); }
+  .opt.selected { background: var(--surface-gold); border-color: rgba(215,255,70,0.33); color: var(--text); }
   .cta { background: var(--gold-fill); color: var(--on-gold); border: none; border-radius: 10px; padding: 16px; font-size: 15px; font-weight: 700; width: 100%; letter-spacing: 0.02em; }
   .cta:hover { background: var(--gold-hover); }
-  .cta-outline { background: transparent; border: 0.5px solid rgba(201,168,76,0.33); border-radius: 10px; padding: 14px; font-size: 14px; color: var(--gold); width: 100%; }
+  .cta-outline { background: transparent; border: 0.5px solid rgba(215,255,70,0.33); border-radius: 10px; padding: 14px; font-size: 14px; color: var(--gold); width: 100%; }
   .cta-skip { background: transparent; border: none; font-size: 12px; color: var(--text-8); width: 100%; padding: 8px; }
   .cta-skip:hover { color: var(--text-6); }
   .ld-card { background: var(--surface); border: 0.5px solid var(--border); border-radius: 12px; overflow: hidden; transition: border-color 0.2s; }
-  .ld-card.answered { border-color: rgba(201,168,76,0.2); }
+  .ld-card.answered { border-color: rgba(215,255,70,0.2); }
   .ld-q { padding: 14px 16px 10px; font-size: 14px; color: var(--text); line-height: 1.5; font-weight: 500; }
   .ld-btns { display: flex; gap: 8px; padding: 0 16px 14px; }
-  .ld-btn { flex: 1; background: var(--surface-2); border: 0.5px solid var(--border); border-radius: 8px; padding: 10px 8px; font-size: 12px; color: var(--text-4); cursor: pointer; font-family: Georgia, serif; transition: all 0.15s; text-align: center; }
+  .ld-btn { flex: 1; background: var(--surface-2); border: 0.5px solid var(--border); border-radius: 8px; padding: 10px 8px; font-size: 12px; color: var(--text-4); cursor: pointer; font-family: Inter, -apple-system, sans-serif; transition: all 0.15s; text-align: center; }
   .ld-btn.picked-yes { background: var(--red-bg); border-color: var(--red-border); color: var(--red-text); }
   .ld-btn.picked-no { background: var(--green-bg); border-color: var(--green-border); color: var(--green-text); }
-  .ld-btn.picked-attacked { background: var(--surface-gold); border-color: rgba(201,168,76,0.5); color: var(--gold); }
+  .ld-btn.picked-attacked { background: var(--surface-gold); border-color: rgba(215,255,70,0.5); color: var(--gold); }
   .ld-response { padding: 10px 16px 14px; border-top: 0.5px solid var(--border-faint); font-size: 13px; line-height: 1.65; display: none; }
   .ld-response.show { display: block; }
   .ld-response.yes-resp { color: var(--red-text); background: var(--red-bg); }
   .ld-response.no-resp { color: var(--green-text); background: var(--green-bg); }
   .ld-response.attacked-resp { color: var(--gold); background: var(--surface-gold); }
   .yn-card { background: var(--surface); border: 0.5px solid var(--border); border-radius: 12px; overflow: hidden; }
-  .yn-card.answered { border-color: rgba(201,168,76,0.2); }
+  .yn-card.answered { border-color: rgba(215,255,70,0.2); }
   .yn-q { padding: 14px 16px 10px; font-size: 14px; color: var(--text); line-height: 1.5; font-weight: 500; }
   .yn-btns { display: flex; gap: 8px; padding: 0 16px 14px; }
-  .yn-btn { flex: 1; background: var(--surface-2); border: 0.5px solid var(--border); border-radius: 8px; padding: 10px 8px; font-size: 13px; color: var(--text-4); cursor: pointer; font-family: Georgia, serif; transition: all 0.15s; text-align: center; }
+  .yn-btn { flex: 1; background: var(--surface-2); border: 0.5px solid var(--border); border-radius: 8px; padding: 10px 8px; font-size: 13px; color: var(--text-4); cursor: pointer; font-family: Inter, -apple-system, sans-serif; transition: all 0.15s; text-align: center; }
   .yn-btn.picked-yes { background: var(--red-bg); border-color: var(--red-border); color: var(--red-text); }
   .yn-btn.picked-no { background: var(--green-bg); border-color: var(--green-border); color: var(--green-text); }
   .yn-response { padding: 10px 16px 14px; border-top: 0.5px solid var(--border-faint); font-size: 13px; line-height: 1.65; display: none; }
   .yn-response.show { display: block; color: var(--red-text); background: var(--red-bg); }
   .yn-response.show-no { display: block; color: var(--green-text); background: var(--green-bg); }
   .crime-item { background: var(--surface); border: 0.5px solid var(--border); border-radius: 10px; padding: 11px 14px; display: flex; align-items: center; gap: 10px; cursor: pointer; transition: all 0.15s; }
-  .crime-item.selected { background: var(--surface-gold); border-color: rgba(201,168,76,0.33); }
+  .crime-item.selected { background: var(--surface-gold); border-color: rgba(215,255,70,0.33); }
   .crime-check { margin-left: auto; width: 18px; height: 18px; border-radius: 50%; border: 0.5px solid var(--border-2); display: flex; align-items: center; justify-content: center; font-size: 10px; color: transparent; flex-shrink: 0; transition: all 0.15s; }
   .crime-item.selected .crime-check { background:var(--gold-fill); border-color: var(--gold); color:var(--on-gold); }
   .belief-card { background: var(--surface); border: 0.5px solid var(--border); border-radius: 12px; overflow: hidden; margin-bottom: 2px; }
@@ -124,9 +124,9 @@
   .decoder-row-text { font-size: 12px; color: var(--text-5); line-height: 1.6; }
   .decoder-verdict { font-size: 13px; color: var(--gold); font-style: italic; margin-top: 10px; line-height: 1.5; }
   .leak-card { background: var(--surface-2); border: 0.5px solid var(--border-2); border-radius: 12px; padding: 16px; }
-  .leak-primary { border-color: rgba(201,168,76,0.3); }
+  .leak-primary { border-color: rgba(215,255,70,0.3); }
   .crew-card { background: var(--surface); border: 0.5px solid var(--border); border-radius: 10px; padding: 13px 14px; display: flex; align-items: flex-start; gap: 12px; }
-  .avatar { width: 38px; height: 38px; border-radius: 50%; background: rgba(201,168,76,0.13); border: 0.5px solid rgba(201,168,76,0.27); display: flex; align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; margin-top: 2px; }
+  .avatar { width: 38px; height: 38px; border-radius: 50%; background: rgba(215,255,70,0.13); border: 0.5px solid rgba(215,255,70,0.27); display: flex; align-items: center; justify-content: center; font-size: 17px; flex-shrink: 0; margin-top: 2px; }
   .crew-name { font-size: 14px; font-weight: 700; color: var(--gold); margin-bottom: 4px; }
   .crew-role { font-size: 13px; color: var(--text-4); line-height: 1.5; }
   .week-card { background: var(--surface); border: 0.5px solid var(--border); border-radius: 10px; padding: 14px; }
@@ -134,32 +134,32 @@
   .week-title { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
   .week-desc { font-size: 12px; color: var(--text-6); line-height: 1.55; }
   .emerg-card { background: var(--surface); border: 0.5px solid var(--border); border-radius: 10px; padding: 14px; cursor: pointer; transition: border-color 0.15s; margin-bottom: 2px; }
-  .emerg-card.open { border-color: rgba(201,168,76,0.33); }
+  .emerg-card.open { border-color: rgba(215,255,70,0.33); }
   .emerg-row { display: flex; align-items: center; gap: 10px; }
   .emerg-icon { font-size: 20px; }
   .emerg-trigger { font-size: 14px; font-weight: 600; color: var(--text); flex: 1; }
   .emerg-toggle { color: var(--gold); font-size: 18px; }
   .emerg-body { font-size: 13px; color: var(--text-3); margin-top: 10px; line-height: 1.7; display: none; }
   .emerg-card.open .emerg-body { display: block; }
-  .email-input { width: 100%; background: var(--bg-deep); border: 0.5px solid var(--border-2); border-radius: 8px; padding: 13px 14px; font-size: 14px; color: var(--text); font-family: Georgia, serif; outline: none; margin-bottom: 12px; display: block; }
-  .email-input:focus { border-color: rgba(201,168,76,0.4); }
+  .email-input { width: 100%; background: var(--bg-deep); border: 0.5px solid var(--border-2); border-radius: 8px; padding: 13px 14px; font-size: 14px; color: var(--text); font-family: Inter, -apple-system, sans-serif; outline: none; margin-bottom: 12px; display: block; }
+  .email-input:focus { border-color: rgba(215,255,70,0.4); }
   .incl { display: flex; align-items: flex-start; gap: 10px; }
   .incl-check { color: var(--gold); font-size: 12px; margin-top: 2px; flex-shrink: 0; }
   .incl-text { font-size: 13px; color: var(--text-4); line-height: 1.4; }
-  .back-btn { background: none; border: none; color: var(--gold); font-size: 13px; font-family: Georgia, serif; padding: 6px 0; text-align: left; display: none; cursor: pointer; opacity: 0.85; }
+  .back-btn { background: none; border: none; color: var(--gold); font-size: 13px; font-family: Inter, -apple-system, sans-serif; padding: 6px 0; text-align: left; display: none; cursor: pointer; opacity: 0.85; }
   .back-btn:hover { opacity: 1; }
   .theme-toggle { background: none; border: 0.5px solid var(--border); border-radius: 20px; height: 26px; font-size: 11px; line-height: 1; color: var(--text-4); cursor: pointer; margin-left: auto; padding: 0 10px; display: flex; align-items: center; gap: 6px; white-space: nowrap; font-family: 'Inter', sans-serif; letter-spacing: 0.02em; }
   .theme-toggle:hover { color: var(--gold); border-color: var(--gold-dim33); }
   #top-bar { background: var(--bg-deep); border-bottom: 0.5px solid var(--border-faint); }
-  .calc-input { width: 100%; background: var(--surface); border: 0.5px solid var(--border); border-radius: 8px; padding: 12px 14px; font-size: 14px; color: var(--text); font-family: Georgia, serif; outline: none; }
-  .calc-input:focus { border-color: rgba(201,168,76,0.4); }
-  .calc-select { width: 100%; background: var(--surface); border: 0.5px solid var(--border); border-radius: 8px; padding: 12px 14px; font-size: 14px; color: var(--text); font-family: Georgia, serif; outline: none; appearance: none; }
+  .calc-input { width: 100%; background: var(--surface); border: 0.5px solid var(--border); border-radius: 8px; padding: 12px 14px; font-size: 14px; color: var(--text); font-family: Inter, -apple-system, sans-serif; outline: none; }
+  .calc-input:focus { border-color: rgba(215,255,70,0.4); }
+  .calc-select { width: 100%; background: var(--surface); border: 0.5px solid var(--border); border-radius: 8px; padding: 12px 14px; font-size: 14px; color: var(--text); font-family: Inter, -apple-system, sans-serif; outline: none; appearance: none; }
   .calc-label { font-size: 11px; color: var(--gold); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
   @media (max-width:420px) { #app { max-width:100%; } }
 
   /* TYPOGRAPHY REFRESH: Inter body, serif headings, more air */
   body { font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif; }
-  h1, h2 { font-family: Georgia, 'Times New Roman', serif; }
+  h1, h2 { font-family: Inter, -apple-system, sans-serif; }
   button { font-family: 'Inter', -apple-system, sans-serif; }
   .sub { font-size: 15px; line-height: 1.75; }
   .sub-sm { font-size: 14px; line-height: 1.7; }
@@ -185,7 +185,7 @@
   .ld-btn, .yn-btn { font-family: 'Inter', sans-serif; }
 
   /* ── BOTTOM NAV (dashboard mode only) ── */
-  #bottom-nav { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 420px; background: var(--nav-bg); border-top: 0.5px solid rgba(201,168,76,0.25); display: none; z-index: 200; backdrop-filter: blur(10px); }
+  #bottom-nav { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 420px; background: var(--nav-bg); border-top: 0.5px solid rgba(215,255,70,0.25); display: none; z-index: 200; backdrop-filter: blur(10px); }
   #bottom-nav.show { display: flex; }
   .nav-tab { flex: 1; background: none; border: none; padding: 10px 4px 14px; text-align: center; color: var(--text-7); font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; cursor: pointer; transition: color 0.15s; }
   .nav-tab .nav-ico { display: block; font-size: 18px; margin-bottom: 4px; }
@@ -200,7 +200,7 @@
   .checkin-line { font-size: 13px; color: var(--text-3); line-height: 1.7; }
   .checkin-actions { display: flex; gap: 10px; margin-top: 10px; }
   .checkin-btn { background: none; border: 0.5px solid var(--border); border-radius: 6px; padding: 6px 12px; font-size: 11px; color: var(--text-6); cursor: pointer; }
-  .checkin-btn:hover { border-color: rgba(201,168,76,0.33); color: var(--gold); }
+  .checkin-btn:hover { border-color: rgba(215,255,70,0.33); color: var(--gold); }
   .checkin-btn.danger:hover { border-color: var(--red-border); color: var(--red-text); }
   .gate-item { display: flex; align-items: flex-start; gap: 12px; padding: 12px 0; border-bottom: 0.5px solid var(--border-faint); cursor: pointer; }
   .gate-box { width: 20px; height: 20px; border-radius: 4px; border: 0.5px solid var(--border-2); flex-shrink: 0; display: flex; align-items: center; justify-content: center; margin-top: 1px; transition: all 0.2s; font-size: 12px; color: transparent; }
@@ -235,6 +235,40 @@
   document.documentElement.setAttribute('data-theme', t);
 })();
 </script>
+
+<style id="landing-look">
+/* Landing page look (navy, lime, coral, Inter). Colours and fonts only. */
+:root, [data-theme="dark"]{
+  --bg:#09111f; --bg-deep:#07101d; --status:#050b16;
+  --surface:#111d30; --surface-2:#16243a; --surface-gold:#18261a;
+  --border:#24324a; --border-2:#2e3d57; --border-faint:#18243a;
+  --text:#ffffff; --text-2:#dce4ef; --text-3:#b8c3d2; --text-4:#aeb9c9; --text-5:#9eabbd; --text-6:#8b98ab; --text-7:#76839a; --text-8:#5f6b80;
+  --gold:#d7ff46; --gold-fill:#d7ff46; --gold-hover:#e4ff7a; --on-gold:#09111f; --gold-dim33:rgba(215,255,70,0.33);
+  --red-bg:#2a1210; --red-border:#ff654f; --red-text:#ff8a78;
+  --green-bg:#0d2418; --green-border:#2f8a4e; --green-text:#7ee0a0;
+  --nav-bg:rgba(9,17,31,0.97);
+  --cta-shadow:#8fa82f;
+}
+[data-theme="light"]{
+  --bg:#f8f7f2; --bg-deep:#ffffff; --status:#e9edf2;
+  --surface:#ffffff; --surface-2:#f1f3f5; --surface-gold:#f4fbd9;
+  --border:#d8ddd8; --border-2:#c3cbc6; --border-faint:#e6e9e6;
+  --text:#09111f; --text-2:#1c2738; --text-3:#374458; --text-4:#475366; --text-5:#536072; --text-6:#5f6b7d; --text-7:#6f7a8b; --text-8:#8a94a3;
+  --gold:#4c6100; --gold-fill:#d7ff46; --gold-hover:#c8f02e; --on-gold:#09111f; --gold-dim33:rgba(76,97,0,0.30);
+  --red-bg:#ffe9e5; --red-border:#e2513b; --red-text:#a53020;
+  --green-bg:#e8f5ec; --green-border:#2f8a4e; --green-text:#226b3b;
+  --nav-bg:rgba(255,255,255,0.97);
+  --cta-shadow:#8fa82f;
+}
+body, button, input, select, textarea{font-family:'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif}
+h1, h2{font-family:'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight:900; letter-spacing:-0.035em; line-height:1.08}
+h3{letter-spacing:-0.02em}
+.cta{border-radius:12px; font-weight:900; box-shadow:0 6px 0 var(--cta-shadow); transition:transform .18s, box-shadow .18s}
+.cta:hover{transform:translateY(2px); box-shadow:0 4px 0 var(--cta-shadow)}
+.cta:focus-visible{outline:3px solid #5fc9ff; outline-offset:4px}
+.cta:disabled{box-shadow:none}
+@media (prefers-reduced-motion: reduce){.cta{transition:none}}
+</style>
 </head>
 <body>
 <div id="app">
@@ -255,7 +289,7 @@
       <p class="sub" style="margin-top:10px">Think you're doing everything right?<br><br>You're training. You're eating well. You've tried the plans. You've blamed carbs, hormones, metabolism, and Monday.<br><br>And still, nothing is shifting.<br><br><strong style="color:var(--text)">Let's test that.</strong></p>
     </div>
     <div class="body">
-      <div class="strip">Not a diet plan. Not a macro calculator. A lie detector, with receipts.</div>
+      <div class="strip">Not a diet plan. Not just a macro calculator. A lie detector, with receipts.</div>
       <div class="strip-dim"><strong style="color:var(--text)">Free:</strong> take the audit and see your main pattern. <strong style="color:var(--text)">Full version, $14.99 USD, one-time, no subscription:</strong> your detailed report, starting targets, six-week plan and rescue tools. Your answers stay on your device.</div>
       <p class="fine" style="margin:6px 0 0">Educational information, not medical advice. If you have a medical condition, are pregnant, or have a history of disordered eating, speak to your GP before changing your diet or exercise.</p>
       <div class="spacer"></div>
@@ -581,7 +615,7 @@
       <div id="wk-now"></div>
       <div id="wk-dyn"></div>
       <div id="wk1-wrap">
-      <div class="week-card" style="border-color:rgba(201,168,76,0.3)">
+      <div class="week-card" style="border-color:rgba(215,255,70,0.3)">
         <div class="week-label">Your job this week</div>
         <div style="font-size:15px;color:var(--text);line-height:1.9;font-weight:600">Stay within your calorie range.<br>Hit your protein target.<br>Track honestly.<br>Apply your 72-hour correction for Days 1–3.</div>
         <div class="week-desc" style="margin-top:8px">That's it. Don't optimise it. Don't make it prettier. Give us seven honest days of data.</div>
@@ -589,7 +623,7 @@
       <div class="week-card" id="wk1-targets"></div>
       <div class="strip" id="wk14-72hr" style="border-left-color:var(--gold)"></div>
       <div class="strip-dim">Use whatever works: the Today tab in this app, a tracking app, a notepad and kitchen scales, or pen and paper. The tool doesn't matter. The honesty does.</div>
-      <div id="wk14-meno" class="strip-dim" style="display:none;border-left-color:rgba(201,168,76,0.4)"></div>
+      <div id="wk14-meno" class="strip-dim" style="display:none;border-left-color:rgba(215,255,70,0.4)"></div>
       <div id="wk1-days"></div>
       <div class="strip" style="margin-top:4px">
         <strong style="color:var(--text);display:block;margin-bottom:6px">How to actually do Week 1:</strong>
@@ -659,7 +693,7 @@
       <p style="font-size:11px;color:var(--gold);letter-spacing:0.1em;text-transform:uppercase">Your Plan Is Built</p>
       <h2 style="font-size:22px;font-weight:700;color:var(--text);line-height:1.3;margin:0">Your Fat Loss Lie Detector Plan Is Built.</h2>
       <p style="font-size:14px;color:var(--text-4);line-height:1.65;margin:0">You don't need another diet. You now have a starting point, a leak report, and a six-week system.</p>
-      <div style="background:var(--surface);border:0.5px solid rgba(201,168,76,0.27);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:12px">
+      <div style="background:var(--surface);border:0.5px solid rgba(215,255,70,0.27);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:12px">
         <div>
           <div style="font-size:10px;color:var(--gold);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:4px">Primary leak</div>
           <div style="font-size:18px;font-weight:700;color:var(--text);line-height:1.2" id="finale-primary"></div>
@@ -697,7 +731,7 @@
       <input id="email-input" type="hidden"><input id="email-consent" type="checkbox" style="display:none"><div id="email-error" style="display:none"></div>
 
       <!-- Action buttons -->
-      <button class="cta" onclick="enterDashboard()" style="background:var(--surface-gold);color:var(--gold);border:0.5px solid rgba(201,168,76,0.33)">Open My Dashboard →</button>
+      <button class="cta" onclick="enterDashboard()" style="background:var(--surface-gold);color:var(--gold);border:0.5px solid rgba(215,255,70,0.33)">Open My Dashboard →</button>
       <button class="cta-outline" onclick="retakeAudit()">Retake the audit</button>
       <div class="fine" style="margin:2px 0 0;text-align:center">Retaking keeps your purchase, your targets and your progress.</div>
       <div style="text-align:center;margin-top:6px"><button type="button" onclick="toggleDeletePanel()" style="background:none;border:none;color:var(--text-7);font-size:12px;text-decoration:underline;cursor:pointer">Delete my data from this device</button></div>
@@ -808,10 +842,10 @@
     </div>
     <div class="body">
       <div id="plan-leak"></div>
-      <div id="plan-meno" class="strip" style="display:none;border-left-color:rgba(201,168,76,0.5)"></div>
+      <div id="plan-meno" class="strip" style="display:none;border-left-color:rgba(215,255,70,0.5)"></div>
       <div id="plan-numbers"></div>
       <div id="plan-programme"></div>
-      <div class="week-card" style="border-color:rgba(201,168,76,0.3)">
+      <div class="week-card" style="border-color:rgba(215,255,70,0.3)">
         <div class="week-label">The Six Week Commitment</div>
         <div class="week-title">You commit to these figures for approximately six weeks.</div>
         <div class="week-desc">One bad weigh-in changes nothing except your mood. The scale wobbles. Trends don't lie. Adjust from trends. Not emotions. If your body weight has changed significantly, reassess the numbers. Don't just cut them.</div>
@@ -1833,7 +1867,7 @@ function buildLeakReport() {
           <div style="font-size:10px;color:${r.text};text-transform:uppercase;letter-spacing:0.08em;font-weight:700">${r.label}</div>
           <div style="font-size:10px;color:${r.badgeFg};background:${r.badgeBg};text-transform:uppercase;letter-spacing:0.08em;font-weight:700;padding:3px 8px;border-radius:12px;white-space:nowrap">${r.badge}</div>
         </div>
-        <div style="font-size:17px;font-weight:800;color:var(--text);margin-bottom:5px;font-family:Georgia,serif">${p.name}</div>
+        <div style="font-size:17px;font-weight:800;color:var(--text);margin-bottom:5px;font-family:Inter, -apple-system, sans-serif">${p.name}</div>
         <div style="font-size:14px;color:var(--text-6);line-height:1.6">${p.desc}</div>
         <div style="margin-top:10px;background:${r.bg};border-radius:8px;padding:10px 12px;border-left:2px solid ${r.border}"><div style="font-size:10px;color:${r.text};text-transform:uppercase;letter-spacing:0.08em;margin-bottom:4px;font-weight:700">${r.fixLabel}</div><div style="font-size:13px;color:var(--text-2);line-height:1.6">${fixText}</div></div>
       </div>`;
@@ -1916,7 +1950,7 @@ function renderCalcResults(t) {
   const goalLbs = t.goalLbs || workingLbs;
   const weightLbs = t.weightLbs || workingLbs;
   body.innerHTML = `
-    <div class="week-card" style="border-color:rgba(201,168,76,0.3)">
+    <div class="week-card" style="border-color:rgba(215,255,70,0.3)">
       <div class="week-label">Calories</div>
       <div class="week-title">${calLow}–${calHigh} per day</div>
       <div class="week-desc">Your working range for the next six weeks. Do not panic-adjust after one weird Tuesday.</div>
@@ -2240,7 +2274,7 @@ function buildPlanTab() {
   document.getElementById('plan-leak').innerHTML = `
     <div class="leak-card" style="border-color:var(--red-border);border-width:1.5px;border-left-width:5px">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px"><div style="font-size:10px;color:var(--red-text);text-transform:uppercase;letter-spacing:0.08em;font-weight:700">Primary Leak</div><div style="font-size:10px;color:#fff;background:var(--red-border);text-transform:uppercase;letter-spacing:0.08em;font-weight:700;padding:3px 8px;border-radius:12px;white-space:nowrap">Fix first</div></div>
-      <div style="font-size:17px;font-weight:800;color:var(--text);margin-bottom:5px;font-family:Georgia,serif">${p.name}</div>
+      <div style="font-size:17px;font-weight:800;color:var(--text);margin-bottom:5px;font-family:Inter, -apple-system, sans-serif">${p.name}</div>
       <div style="font-size:14px;color:var(--text-5);line-height:1.65">${p.desc}</div>
     </div>`;
   const meno = document.getElementById('plan-meno');
@@ -2250,7 +2284,7 @@ function buildPlanTab() {
   const numbers = document.getElementById('plan-numbers');
   if (t) {
     numbers.innerHTML = `
-      <div class="week-card" style="border-color:rgba(201,168,76,0.3)"><div class="week-label">Calories</div><div class="week-title">${t.calLow}–${t.calHigh} per day</div><div class="week-desc">Your six-week working range. Stay in it, collect the data, let the plan work. Consistency before adjustment.</div></div>
+      <div class="week-card" style="border-color:rgba(215,255,70,0.3)"><div class="week-label">Calories</div><div class="week-title">${t.calLow}–${t.calHigh} per day</div><div class="week-desc">Your six-week working range. Stay in it, collect the data, let the plan work. Consistency before adjustment.</div></div>
       <div class="week-card"><div class="week-label">Protein</div><div class="week-title">${t.protLow}–${t.protMid}g per day <span style="font-size:11px;color:var(--text-7)">(up to ${t.protHigh}g)</span></div><div class="week-desc">Hit this quietly. No speeches at dinner.</div></div>
       <div class="week-card"><div class="week-label">Training</div><div class="week-title">${t.trainRec}</div><div class="week-desc">If the weight on the bar has not changed, neither has your body.</div></div>
       <div class="week-card"><div class="week-label">Steps</div><div class="week-title">${t.steps} most days</div><div class="week-desc">Background movement. Not punishment.</div></div>
@@ -2426,7 +2460,7 @@ function renderCalcResults(t) {
   body.innerHTML = floorNote + `
     <div class="strip" style="margin-bottom:2px">Five building blocks. Do them in this order. Each one makes the next one easier.</div>
 
-    <div class="week-card" style="border-color:rgba(201,168,76,0.3)">
+    <div class="week-card" style="border-color:rgba(215,255,70,0.3)">
       <span class="step-tag">Step 1</span>
       <div class="week-label">Your budget</div>
       <div class="week-title">${calLow}–${calHigh} calories a day</div>
@@ -2700,7 +2734,7 @@ function buildProteinDay(scroll) {
       : short > T * 0.25
         ? `About ${short}g short. Your list is not enough for a full day yet. Pick more foods, or add a shake.`
         : `About ${short}g short. Add a shake, or a bigger portion at dinner.`;
-  let html = `<div class="week-card" style="border-color:rgba(201,168,76,0.3)"><div class="week-label">Your protein day</div><div class="week-title">Your target: ${T}g protein</div><div class="week-desc">This example provides about <strong style="color:var(--text)">${total}g</strong>. ${verdict}<br><br>It uses the foods you chose. Carbs and fats are in the meals so they look like real food, but this screen only counts protein.</div>` +
+  let html = `<div class="week-card" style="border-color:rgba(215,255,70,0.3)"><div class="week-label">Your protein day</div><div class="week-title">Your target: ${T}g protein</div><div class="week-desc">This example provides about <strong style="color:var(--text)">${total}g</strong>. ${verdict}<br><br>It uses the foods you chose. Carbs and fats are in the meals so they look like real food, but this screen only counts protein.</div>` +
     `<button type="button" class="cta-outline" style="margin-top:10px" onclick="anotherProtDay()">Show me another day</button></div>` + cards;
   html += `<div class="strip">Portions are approximate. Check labels, and weigh your own. Calories are covered in the sample days.</div>`;
   html += `<div class="week-card"><div class="week-label">Your protein cheat sheet</div>` +
@@ -2817,7 +2851,7 @@ function oneToOneHTML() {
   const href = BOOKING_URL
     ? BOOKING_URL
     : 'mailto:' + SUPPORT_EMAIL + '?subject=' + encodeURIComponent('Fat Loss Plan Review') + '&body=' + encodeURIComponent('Hi DJ, I would like to book a Fat Loss Plan Review. Here is what I am doing at the moment:');
-  return `<div class="week-card" style="border-color:rgba(201,168,76,0.4)">
+  return `<div class="week-card" style="border-color:rgba(215,255,70,0.4)">
     <div class="week-label">Optional · One-to-one with DJ</div>
     <div class="week-title">Fat Loss Plan Review</div>
     <div class="week-desc">A 45-minute one-to-one call. When you book, you answer a short question about what you are doing now. On the call we go through it together. Within 2 working days you get your 3 biggest priorities and a revised weekly outline in writing, plus one follow-up email for questions. The app is complete without it. This is for when you would like a second pair of eyes.<br><br><strong style="color:var(--text);font-size:16px">$99 USD</strong></div>
@@ -3076,7 +3110,7 @@ function buildPattern() {
     const block = document.createElement('div');
     block.style.cssText = 'display:flex;flex-direction:column;gap:8px';
     const label = document.createElement('p');
-    label.style.cssText = 'font-size:16px;font-weight:700;color:var(--text);line-height:1.4;font-family:Georgia,serif';
+    label.style.cssText = 'font-size:16px;font-weight:700;color:var(--text);line-height:1.4;font-family:Inter, -apple-system, sans-serif';
     label.textContent = q.q;
     block.appendChild(label);
     const grid = document.createElement('div');
@@ -3343,7 +3377,7 @@ function alcoholCardHtml() {
     ['Do not start on white spirits for the maths.', 'If you do not usually drink them, this is not the week to begin. Count what you actually enjoy.'],
     ['Carbs need a place.', 'If you leave them no room, they turn up later as leftover pizza boxes. Plan them in.']
   ];
-  return `<div class="week-card" style="border-color:rgba(201,168,76,0.3)"><div class="week-label">Alcohol: plan it, do not pretend it away</div>` +
+  return `<div class="week-card" style="border-color:rgba(215,255,70,0.3)"><div class="week-label">Alcohol: plan it, do not pretend it away</div>` +
     rows.map(r => `<div class="meal-line"><strong style="color:var(--text)">${r[0]}</strong> ${r[1]}</div>`).join('') +
     `<div class="strip-dim" style="margin-top:8px">Approximate figures. Check the label or a food database for your own drinks.</div></div>`;
 }
@@ -3481,7 +3515,7 @@ function buildWeekNow() {
   if (h2) h2.textContent = g.promise;
   if (sub) sub.textContent = 'Same calorie range. Same protein target. One new skill this week.';
   const store = readKey('fll_wk' + view + '_ticked', {});
-  let html = `<div class="week-card" style="border-color:rgba(201,168,76,0.3)"><div class="week-label">What you leave with</div><div class="week-title">${g.result}</div><div class="week-desc">${g.why}</div></div>`;
+  let html = `<div class="week-card" style="border-color:rgba(215,255,70,0.3)"><div class="week-label">What you leave with</div><div class="week-title">${g.result}</div><div class="week-desc">${g.why}</div></div>`;
   html += `<div class="week-card"><div class="week-label">Set up (do this first)</div>` + g.setup.map(s => `<div class="meal-line">• ${s}</div>`).join('') + `<div class="strip-dim" style="margin-top:8px">${g.example}</div></div>`;
   html += buildToolHtml(view);
   if (view === 2) html += buildToolHtml(8);
@@ -3506,7 +3540,7 @@ function buildWeekNow() {
 
 function reviewPanelHtml() {
   const rows = [['Is the trend moving?', 'Look at the Progress tab: weight, waist and clothes over six weeks, not one weigh-in.'], ['What worked?', 'Keep it exactly as it is.'], ['What kept breaking?', 'Pick the one thing and change that, not everything.'], ['Do your numbers still fit?', 'If your weight has changed a lot, use Review My Targets in the Plan tab. A review is not an instruction to eat less.']];
-  return `<div class="week-card" style="border-color:rgba(201,168,76,0.3)"><div class="week-label">Six weeks done</div><div class="week-title">Time for the review.</div>` + rows.map(c => `<div class="meal-line"><strong style="color:var(--text)">${c[0]}</strong><br>${c[1]}</div>`).join('') + `</div>` +
+  return `<div class="week-card" style="border-color:rgba(215,255,70,0.3)"><div class="week-label">Six weeks done</div><div class="week-title">Time for the review.</div>` + rows.map(c => `<div class="meal-line"><strong style="color:var(--text)">${c[0]}</strong><br>${c[1]}</div>`).join('') + `</div>` +
     `<button class="cta" onclick="showTab('progress')">Look at my progress →</button>` +
     `<button class="cta-outline" style="margin-top:8px" onclick="setCurWeek(6)">Repeat Week 6</button>` +
     `<button class="cta-outline" style="margin-top:8px" onclick="setCurWeek(2)">Run the system again from Week 2</button>` +
@@ -3602,7 +3636,7 @@ function copySummary(btn) {
 function printSummary() {
   let pv = document.getElementById('print-view');
   if (!pv) { pv = document.createElement('div'); pv.id = 'print-view'; document.body.appendChild(pv); }
-  pv.innerHTML = '<pre style="white-space:pre-wrap;font-family:Georgia,serif;font-size:13px;line-height:1.5">' + esc(buildSummaryText()) + '</pre>';
+  pv.innerHTML = '<pre style="white-space:pre-wrap;font-family:Inter, -apple-system, sans-serif;font-size:13px;line-height:1.5">' + esc(buildSummaryText()) + '</pre>';
   document.body.classList.add('printing');
   setTimeout(() => { window.print(); setTimeout(() => document.body.classList.remove('printing'), 500); }, 50);
 }
